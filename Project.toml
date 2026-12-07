@@ -8,7 +8,7 @@ Hecke = "3e1990a7-5d81-5526-99ce-9ba3ff248f21"
 ZipFile = "a5390f91-8eb1-5f08-bee0-b1d1ffed6cea"
 
 [compat]
-Hecke = "0.39.13, 0.40"
+Hecke = ">=0.39.13"
 ZipFile = "0.10"
 julia = "1.10"
 
